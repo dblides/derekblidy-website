@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ProfilePortrait from "./ProfilePortrait";
 
 // Photos from /public/main photos/ — add more filenames here as you drop in new images
 const stripPhotos = [
@@ -113,23 +114,8 @@ export default function AboutSection() {
             </div>
           </div>
 
-          {/* Portrait placeholder */}
           <div className="order-1 lg:order-2 flex justify-center">
-            <div className="relative">
-              {/* Decorative yellow square behind */}
-              <div className="absolute -top-4 -left-4 w-full h-full bg-yellow-400 rounded-2xl" />
-              {/* Photo container */}
-              <div className="relative w-72 h-80 sm:w-80 sm:h-96 bg-gray-100 rounded-2xl overflow-hidden border border-gray-200">
-                <Image
-                  src="/Profile%20photo/IMG_5144.PNG"
-                  alt="Derek Blidy"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 640px) 288px, 320px"
-                  priority
-                />
-              </div>
-            </div>
+            <ProfilePortrait />
           </div>
         </div>
       </div>
