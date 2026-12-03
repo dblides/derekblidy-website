@@ -75,6 +75,10 @@ const contentByYear: YearContent[] = [
           { title: "Galatians 6:14", creator: "May I never boast except in the cross of our Lord Jesus Christ, through which the world has been crucified to me, and I to the world.", note: "" },
           { title: "Isaiah 55:8-9", creator: "For my thoughts are not your thoughts, neither are your ways my ways, declares the Lord. As the heavens are higher than the earth, so are my ways higher than your ways and my thoughts than your thoughts.", note: "" },
           { title: "Matthew 6:33-34", creator: "But seek first his kingdom and his righteousness, and all these things will be given to you as well. Therefore do not worry about tomorrow, for tomorrow will worry about itself. Each day has enough trouble of its own.", note: "" },
+          {
+            title: "Romans 8:5-6",
+            note: "Those who live according to the flesh have their minds set on what the flesh desires; but those who live in accordance with the Spirit have their minds set on what the Spirit desires. The mind governed by the flesh is death, but the mind governed by the Spirit is life and peace.",
+          },
         ],
       },
     ],
@@ -493,6 +497,9 @@ export default function ContentSection() {
                               </span>
                             )}
                           </p>
+                          {cat.category === "Scriptures, Ideas & Philosophies" && item.note && (
+                            <p className="mt-1 text-sm text-gray-600">{item.note}</p>
+                          )}
                         </div>
                       </div>
                     </li>
