@@ -32,7 +32,7 @@ const contentByYear: YearContent[] = [
         category: "Books",
         emoji: "📚",
         items: [
-          { title: "The Bible (in progress)", creator: "", note: "" },
+          { title: "The Bible", creator: "", note: "" },
           { title: "Chess Story", creator: "Stefan Zweig", note: "" },
           { title: "Ashes of Man", creator: "Christopher Ruocchio", note: "" },
           { title: "The Strength of the Few", creator: "James Islington", note: "" },
@@ -48,6 +48,7 @@ const contentByYear: YearContent[] = [
           { title: "Good Morning, Holy Spirit", creator: "Benny Hinn", note: "" },
           { title: "Jade City", creator: "Fonda Lee", note: "" },
           { title: "Jade War", creator: "Fonda Lee", note: "" },
+          { title: "Why Revival Tarries", creator: "Leonard Ravenhill", note: "" },
         ],
       },
       {

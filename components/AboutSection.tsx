@@ -74,8 +74,8 @@ export default function AboutSection() {
             <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
               <p>
                 I&apos;m a disciple of Christ, a husband and an entrepreneur. I
-                spend the majority of my time building my company Talas. When
-                I&apos;m not working on Talas I&apos;m reading, praying,
+                spend the majority of my time building my company Midici. When
+                I&apos;m not working on Midici I&apos;m reading, praying,
                 exercising or exploring my new curiosity of the year including
                 marathon running, blockchain, and much more.
               </p>

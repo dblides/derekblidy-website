@@ -15,6 +15,11 @@ const entries: TimelineEntry[] = [
     date: "2026",
   },
   {
+    emoji: "💼",
+    description: "Rebranded Talas to Midici",
+    date: "November 2026",
+  },
+  {
     emoji: "💒",
     description: "First time officiating a wedding",
     date: "September 2026",
