@@ -14,7 +14,12 @@ const entries: TimelineEntry[] = [
     description: "Today!",
     date: "2026",
   },
-  {
+    {
+    emoji: "🌱",
+    description: "Built my first terrarium",
+    date: "December 2026",
+  },
+{
     emoji: "💼",
     description: "Rebranded Talas to Midici",
     date: "November 2026",
