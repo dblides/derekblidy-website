@@ -49,6 +49,8 @@ const contentByYear: YearContent[] = [
           { title: "Jade City", creator: "Fonda Lee", note: "" },
           { title: "Jade War", creator: "Fonda Lee", note: "" },
           { title: "Why Revival Tarries", creator: "Leonard Ravenhill", note: "" },
+          { title: "Dungeon Crawler Carl", creator: "Matt Dinniman", note: "" },
+          { title: "Carl's Doomsday Scenario", creator: "Matt Dinniman", note: "" },
         ],
       },
       {
